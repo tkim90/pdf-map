@@ -1,0 +1,1848 @@
+{
+  "file": "Americas-AI-Action-Plan-short.pdf",
+  "totalPages": 5,
+  "items": [
+    {
+      "type": "subheading",
+      "title": "and 47 th",
+      "page": 1,
+      "line": 8,
+      "coordinates": {
+        "x": 0,
+        "y": 648
+      }
+    },
+    {
+      "type": "subheading",
+      "title": "President of the United States",
+      "page": 1,
+      "line": 9,
+      "coordinates": {
+        "x": 0,
+        "y": 720
+      }
+    },
+    {
+      "type": "subheading",
+      "title": "8 Advance the Science of AI",
+      "page": 2,
+      "line": 9,
+      "coordinates": {
+        "x": 0,
+        "y": 436.5
+      }
+    },
+    {
+      "type": "subheading",
+      "title": "Trump",
+      "page": 3,
+      "line": 36,
+      "coordinates": {
+        "x": 0,
+        "y": 504
+      }
+    },
+    {
+      "type": "subheading",
+      "title": "Biden",
+      "page": 3,
+      "line": 39,
+      "coordinates": {
+        "x": 0,
+        "y": 540
+      }
+    },
+    {
+      "type": "subheading",
+      "title": "the 1",
+      "page": 3,
+      "line": 50,
+      "coordinates": {
+        "x": 0,
+        "y": 672
+      }
+    }
+  ],
+  "entities": [
+    {
+      "name": "President",
+      "type": "person",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 157.667,
+            "width": 468.1401199999999,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 241.09301599999992,
+            "y": 470.88,
+            "width": 48.92486400000007,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 700.2,
+            "width": 458.735888,
+            "height": 8.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 710.04096,
+            "width": 456.3022000000008,
+            "height": 8.04
+          },
+          "text": "president"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 157.667,
+            "width": 468.1401199999999,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 241.09301599999992,
+            "y": 470.88,
+            "width": 48.92486400000007,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 700.2,
+            "width": 458.735888,
+            "height": 8.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 710.04096,
+            "width": 456.3022000000008,
+            "height": 8.04
+          },
+          "text": "president"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 157.667,
+            "width": 468.1401199999999,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 241.09301599999992,
+            "y": 470.88,
+            "width": 48.92486400000007,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 700.2,
+            "width": 458.735888,
+            "height": 8.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 710.04096,
+            "width": 456.3022000000008,
+            "height": 8.04
+          },
+          "text": "president"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 157.667,
+            "width": 468.1401199999999,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 241.09301599999992,
+            "y": 470.88,
+            "width": 48.92486400000007,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 700.2,
+            "width": 458.735888,
+            "height": 8.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 710.04096,
+            "width": 456.3022000000008,
+            "height": 8.04
+          },
+          "text": "president"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 229.31569999999996,
+            "width": 468.05183999999997,
+            "height": 11.04
+          },
+          "text": "President"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 229.31569999999996,
+            "width": 468.05183999999997,
+            "height": 11.04
+          },
+          "text": "President"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "Federal agencies",
+      "type": "organization",
+      "occurrences": [
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 375.9398,
+            "width": 435.8415360000001,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 435.9312,
+            "width": 435.7487599999999,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.04768,
+            "y": 482.63469999999995,
+            "width": 435.7179080000002,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 375.9398,
+            "width": 435.8415360000001,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 435.9312,
+            "width": 435.7487599999999,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.04768,
+            "y": 482.63469999999995,
+            "width": 435.7179080000002,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 375.9398,
+            "width": 435.8415360000001,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 435.9312,
+            "width": 435.7487599999999,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.04768,
+            "y": 482.63469999999995,
+            "width": 435.7179080000002,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 375.9398,
+            "width": 435.8415360000001,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 435.9312,
+            "width": 435.7487599999999,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.04768,
+            "y": 482.63469999999995,
+            "width": 435.7179080000002,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 375.9398,
+            "width": 435.8415360000001,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 435.9312,
+            "width": 435.7487599999999,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.04768,
+            "y": 482.63469999999995,
+            "width": 435.7179080000002,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 375.9398,
+            "width": 435.8415360000001,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 435.9312,
+            "width": 435.7487599999999,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.04768,
+            "y": 482.63469999999995,
+            "width": 435.7179080000002,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 375.9398,
+            "width": 435.8415360000001,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 435.9312,
+            "width": 435.7487599999999,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.04768,
+            "y": 482.63469999999995,
+            "width": 435.7179080000002,
+            "height": 11.04
+          },
+          "text": "Federal agencies"
+        }
+      ],
+      "firstPage": 5
+    },
+    {
+      "name": "AMERICA",
+      "type": "topic",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 247.92,
+            "y": 41.879999999999995,
+            "width": 116.16,
+            "height": 12
+          },
+          "text": "AMERICA"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.01104,
+            "y": 171.1027,
+            "width": 467.96349999999995,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.01104,
+            "y": 184.5384,
+            "width": 468.12358000000006,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 230.75570000000002,
+            "width": 468.10266400000006,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 376.8922,
+            "width": 468.15336800000006,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 549.9485,
+            "width": 467.9922240000002,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 71.97792,
+            "y": 576.8198,
+            "width": 111.92020800000004,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 71.97792,
+            "y": 596.2613,
+            "width": 468.17548800000014,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 385.5801200000001,
+            "y": 636.4579,
+            "width": 49.44816000000003,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.357,
+            "y": 680.76,
+            "width": 422.5840479999997,
+            "height": 8.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 247.92,
+            "y": 41.879999999999995,
+            "width": 116.16,
+            "height": 12
+          },
+          "text": "AMERICA"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 72,
+            "y": 117.35999999999999,
+            "width": 468.16444800000033,
+            "height": 11.04
+          },
+          "text": "America"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 72,
+            "y": 215.87999999999997,
+            "width": 468.1070000000002,
+            "height": 11.04
+          },
+          "text": "America"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "AI systems",
+      "type": "organization",
+      "occurrences": [
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 117.83469999999997,
+            "width": 468.0629200000001,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 144.70609999999996,
+            "width": 468.20640000000014,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 117.83469999999997,
+            "width": 468.0629200000001,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 144.70609999999996,
+            "width": 468.20640000000014,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 117.83469999999997,
+            "width": 468.0629200000001,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 144.70609999999996,
+            "width": 468.20640000000014,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 117.83469999999997,
+            "width": 468.0629200000001,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 144.70609999999996,
+            "width": 468.20640000000014,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 117.83469999999997,
+            "width": 468.0629200000001,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 144.70609999999996,
+            "width": 468.20640000000014,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 72,
+            "y": 117.35999999999999,
+            "width": 468.16444800000033,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 72,
+            "y": 117.35999999999999,
+            "width": 468.16444800000033,
+            "height": 11.04
+          },
+          "text": "AI systems"
+        }
+      ],
+      "firstPage": 4
+    },
+    {
+      "name": "United States",
+      "type": "topic",
+      "occurrences": [
+        {
+          "page": 1,
+          "boundingBox": {
+            "x": 108,
+            "y": 374.286,
+            "width": 395.96220000000045,
+            "height": 18
+          },
+          "text": "United States"
+        },
+        {
+          "page": 1,
+          "boundingBox": {
+            "x": 260.2811,
+            "y": 518.28,
+            "width": 159.10204800000002,
+            "height": 15.96
+          },
+          "text": "United States"
+        },
+        {
+          "page": 1,
+          "boundingBox": {
+            "x": 108,
+            "y": 374.286,
+            "width": 395.96220000000045,
+            "height": 18
+          },
+          "text": "United States"
+        },
+        {
+          "page": 1,
+          "boundingBox": {
+            "x": 260.2811,
+            "y": 518.28,
+            "width": 159.10204800000002,
+            "height": 15.96
+          },
+          "text": "United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 117.35999999999999,
+            "width": 468.0539999999994,
+            "height": 11.04
+          },
+          "text": "United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 144.23139999999998,
+            "width": 467.9900160000009,
+            "height": 11.04
+          },
+          "text": "United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 245.39476,
+            "y": 390.32779999999997,
+            "width": 75.897752,
+            "height": 11.04
+          },
+          "text": "United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 117.35999999999999,
+            "width": 468.0539999999994,
+            "height": 11.04
+          },
+          "text": "United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 144.23139999999998,
+            "width": 467.9900160000009,
+            "height": 11.04
+          },
+          "text": "United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 245.39476,
+            "y": 390.32779999999997,
+            "width": 75.897752,
+            "height": 11.04
+          },
+          "text": "United States"
+        }
+      ],
+      "firstPage": 1
+    },
+    {
+      "name": "Federal government",
+      "type": "organization",
+      "occurrences": [
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 144.23139999999998,
+            "width": 468.174344,
+            "height": 11.04
+          },
+          "text": "Federal government"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 72.00528,
+            "y": 269.52529999999996,
+            "width": 468.08496000000014,
+            "height": 11.04
+          },
+          "text": "Federal government"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 144.23139999999998,
+            "width": 468.174344,
+            "height": 11.04
+          },
+          "text": "Federal government"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 72.00528,
+            "y": 269.52529999999996,
+            "width": 468.08496000000014,
+            "height": 11.04
+          },
+          "text": "Federal government"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 144.23139999999998,
+            "width": 468.174344,
+            "height": 11.04
+          },
+          "text": "Federal government"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 72.00528,
+            "y": 269.52529999999996,
+            "width": 468.08496000000014,
+            "height": 11.04
+          },
+          "text": "Federal government"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 144.23139999999998,
+            "width": 468.174344,
+            "height": 11.04
+          },
+          "text": "Federal government"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 72.00528,
+            "y": 269.52529999999996,
+            "width": 468.08496000000014,
+            "height": 11.04
+          },
+          "text": "Federal government"
+        }
+      ],
+      "firstPage": 5
+    },
+    {
+      "name": "AI development",
+      "type": "organization",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 444.07059999999996,
+            "width": 468.0960000000002,
+            "height": 11.04
+          },
+          "text": "AI development"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 444.07059999999996,
+            "width": 468.0960000000002,
+            "height": 11.04
+          },
+          "text": "AI development"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 444.07059999999996,
+            "width": 468.0960000000002,
+            "height": 11.04
+          },
+          "text": "AI development"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 462.8026,
+            "width": 353.0702000000003,
+            "height": 11.04
+          },
+          "text": "AI development"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 462.8026,
+            "width": 353.0702000000003,
+            "height": 11.04
+          },
+          "text": "AI development"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 462.8026,
+            "width": 353.0702000000003,
+            "height": 11.04
+          },
+          "text": "AI development"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "American workers",
+      "type": "organization",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 71.97792,
+            "y": 596.2613,
+            "width": 468.17548800000014,
+            "height": 11.04
+          },
+          "text": "American workers"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 385.5801200000001,
+            "y": 636.4579,
+            "width": 100.50815999999998,
+            "height": 11.04
+          },
+          "text": "American workers"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 71.97792,
+            "y": 596.2613,
+            "width": 468.17548800000014,
+            "height": 11.04
+          },
+          "text": "American workers"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 385.5801200000001,
+            "y": 636.4579,
+            "width": 100.50815999999998,
+            "height": 11.04
+          },
+          "text": "American workers"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 71.97792,
+            "y": 596.2613,
+            "width": 468.17548800000014,
+            "height": 11.04
+          },
+          "text": "American workers"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 385.5801200000001,
+            "y": 636.4579,
+            "width": 100.50815999999998,
+            "height": 11.04
+          },
+          "text": "American workers"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "Vance",
+      "type": "person",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "Vance"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 549.9485,
+            "width": 467.9922240000002,
+            "height": 11.04
+          },
+          "text": "vance"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 700.2,
+            "width": 458.735888,
+            "height": 8.04
+          },
+          "text": "Vance"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "Vance"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 549.9485,
+            "width": 467.9922240000002,
+            "height": 11.04
+          },
+          "text": "vance"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 700.2,
+            "width": 458.735888,
+            "height": 8.04
+          },
+          "text": "Vance"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "the United States",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 1,
+          "boundingBox": {
+            "x": 108,
+            "y": 374.286,
+            "width": 395.96220000000045,
+            "height": 18
+          },
+          "text": "the United States"
+        },
+        {
+          "page": 1,
+          "boundingBox": {
+            "x": 260.2811,
+            "y": 518.28,
+            "width": 159.10204800000002,
+            "height": 15.96
+          },
+          "text": "the United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 117.35999999999999,
+            "width": 468.0539999999994,
+            "height": 11.04
+          },
+          "text": "The United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 144.23139999999998,
+            "width": 467.9900160000009,
+            "height": 11.04
+          },
+          "text": "the United States"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 215.8738,
+            "y": 390.32779999999997,
+            "width": 105.418712,
+            "height": 11.04
+          },
+          "text": "The United States"
+        }
+      ],
+      "firstPage": 1
+    },
+    {
+      "name": "artificial intelligence",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 117.35999999999999,
+            "width": 468.0539999999994,
+            "height": 11.04
+          },
+          "text": "artificial intelligence"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.01104,
+            "y": 184.5384,
+            "width": 468.12358000000006,
+            "height": 11.04
+          },
+          "text": "Artificial Intelligence"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.357,
+            "y": 680.76,
+            "width": 422.5840479999997,
+            "height": 8.04
+          },
+          "text": "Artificial Intelligence"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 700.2,
+            "width": 458.735888,
+            "height": 8.04
+          },
+          "text": "Artificial Intelligence"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "an industrial revolution",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.01152,
+            "y": 257.627,
+            "width": 467.8994480000007,
+            "height": 11.04
+          },
+          "text": "an industrial revolution"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.02256,
+            "y": 330.70079999999996,
+            "width": 468.04963200000066,
+            "height": 11.04
+          },
+          "text": "An industrial revolution"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.01152,
+            "y": 257.627,
+            "width": 467.8994480000007,
+            "height": 11.04
+          },
+          "text": "an industrial revolution"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.02256,
+            "y": 330.70079999999996,
+            "width": 468.04963200000066,
+            "height": 11.04
+          },
+          "text": "An industrial revolution"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "Paris",
+      "type": "topic",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "Paris"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 700.2,
+            "width": 458.735888,
+            "height": 8.04
+          },
+          "text": "Paris"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.36084,
+            "y": 710.04096,
+            "width": 456.3022000000008,
+            "height": 8.04
+          },
+          "text": "paris"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "President Trump",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 157.667,
+            "width": 468.1401199999999,
+            "height": 11.04
+          },
+          "text": "President Trump"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 241.09301599999992,
+            "y": 470.88,
+            "width": 90.569952,
+            "height": 11.04
+          },
+          "text": "President Trump"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 229.31569999999996,
+            "width": 468.05183999999997,
+            "height": 11.04
+          },
+          "text": "President Trump"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "the President",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 250.657,
+            "width": 468.18321600000036,
+            "height": 11.04
+          },
+          "text": "the President"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 72.00144,
+            "y": 316.28979999999996,
+            "width": 272.97062400000016,
+            "height": 11.04
+          },
+          "text": "the President"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 72.00144,
+            "y": 420.80539999999996,
+            "width": 271.28591999999986,
+            "height": 11.04
+          },
+          "text": "the President"
+        }
+      ],
+      "firstPage": 4
+    },
+    {
+      "name": "AI Innovation",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 165.12,
+            "y": 71.75999999999996,
+            "width": 281.87516800000003,
+            "height": 26.04
+          },
+          "text": "AI Innovation"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.0568,
+            "y": 375.9398,
+            "width": 435.8415360000001,
+            "height": 11.04
+          },
+          "text": "AI innovation"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 95.04672,
+            "y": 616.1861,
+            "width": 435.8039999999996,
+            "height": 11.04
+          },
+          "text": "AI innovation"
+        }
+      ],
+      "firstPage": 5
+    },
+    {
+      "name": "Empower American Workers",
+      "type": "organization",
+      "occurrences": [
+        {
+          "page": 2,
+          "boundingBox": {
+            "x": 82.80048,
+            "y": 212.87089999999998,
+            "width": 449.93521999999837,
+            "height": 11.04
+          },
+          "text": "Empower American Workers"
+        },
+        {
+          "page": 2,
+          "boundingBox": {
+            "x": 82.80048,
+            "y": 212.87089999999998,
+            "width": 449.93521999999837,
+            "height": 11.04
+          },
+          "text": "Empower American Workers"
+        }
+      ],
+      "firstPage": 2
+    },
+    {
+      "name": "Combat Synthetic Media",
+      "type": "organization",
+      "occurrences": [
+        {
+          "page": 2,
+          "boundingBox": {
+            "x": 82.80048,
+            "y": 347.1173,
+            "width": 457.2149959999989,
+            "height": 11.04
+          },
+          "text": "Combat Synthetic Media"
+        },
+        {
+          "page": 2,
+          "boundingBox": {
+            "x": 82.80048,
+            "y": 347.1173,
+            "width": 457.2149959999989,
+            "height": 11.04
+          },
+          "text": "Combat Synthetic Media"
+        }
+      ],
+      "firstPage": 2
+    },
+    {
+      "name": "Intelligence Community",
+      "type": "organization",
+      "occurrences": [
+        {
+          "page": 2,
+          "boundingBox": {
+            "x": 82.82256,
+            "y": 442.65979999999996,
+            "width": 457.21170399999977,
+            "height": 11.04
+          },
+          "text": "Intelligence Community"
+        },
+        {
+          "page": 2,
+          "boundingBox": {
+            "x": 82.82256,
+            "y": 442.65979999999996,
+            "width": 457.21170399999977,
+            "height": 11.04
+          },
+          "text": "Intelligence Community"
+        }
+      ],
+      "firstPage": 2
+    },
+    {
+      "name": "Data Centers",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 2,
+          "boundingBox": {
+            "x": 82.80048,
+            "y": 388.9171,
+            "width": 402.02601599999997,
+            "height": 11.04
+          },
+          "text": "Data Centers"
+        },
+        {
+          "page": 2,
+          "boundingBox": {
+            "x": 82.82256,
+            "y": 442.65979999999996,
+            "width": 457.21170399999977,
+            "height": 11.04
+          },
+          "text": "Data Centers"
+        }
+      ],
+      "firstPage": 2
+    },
+    {
+      "name": "President Vance",
+      "type": "person",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "President Vance"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 430.63489999999996,
+            "width": 468.21632000000005,
+            "height": 11.04
+          },
+          "text": "President Vance"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "this goal",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 157.667,
+            "width": 468.1401199999999,
+            "height": 11.04
+          },
+          "text": "this goal"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 229.31569999999996,
+            "width": 468.05183999999997,
+            "height": 11.04
+          },
+          "text": "this goal"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "Executive Order 14179",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.01104,
+            "y": 171.1027,
+            "width": 467.96349999999995,
+            "height": 11.04
+          },
+          "text": "Executive Order 14179"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.357,
+            "y": 680.76,
+            "width": 422.5840479999997,
+            "height": 8.04
+          },
+          "text": "Executive Order 14179"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "Removing Barriers",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.01104,
+            "y": 171.1027,
+            "width": 467.96349999999995,
+            "height": 11.04
+          },
+          "text": "Removing Barriers"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 81.357,
+            "y": 680.76,
+            "width": 422.5840479999997,
+            "height": 8.04
+          },
+          "text": "Removing Barriers"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "the AI race",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 217.32000000000002,
+            "width": 467.8697200000002,
+            "height": 11.04
+          },
+          "text": "the AI race"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 264.0926,
+            "width": 463.09271200000035,
+            "height": 11.04
+          },
+          "text": "The AI race"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "the American people",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 230.75570000000002,
+            "width": 468.10266400000006,
+            "height": 11.04
+          },
+          "text": "the American people"
+        },
+        {
+          "page": 4,
+          "boundingBox": {
+            "x": 71.9904,
+            "y": 250.657,
+            "width": 468.18321600000036,
+            "height": 11.04
+          },
+          "text": "the American people"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "an information revolution",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 201.27225599999997,
+            "y": 271.0627,
+            "width": 230.6211840000003,
+            "height": 11.04
+          },
+          "text": "an information revolution"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.02256,
+            "y": 330.70079999999996,
+            "width": 468.04963200000066,
+            "height": 11.04
+          },
+          "text": "an information revolution"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "three pillars",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72.00048,
+            "y": 376.8922,
+            "width": 468.15336800000006,
+            "height": 11.04
+          },
+          "text": "three pillars"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 71.97792,
+            "y": 596.2613,
+            "width": 468.17548800000014,
+            "height": 11.04
+          },
+          "text": "three pillars"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "bureaucratic red tape",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 517.1928,
+            "width": 468.13132800000017,
+            "height": 11.04
+          },
+          "text": "bureaucratic red tape"
+        },
+        {
+          "page": 5,
+          "boundingBox": {
+            "x": 71.98896,
+            "y": 229.31569999999996,
+            "width": 468.05183999999997,
+            "height": 11.04
+          },
+          "text": "bureaucratic red tape"
+        }
+      ],
+      "firstPage": 3
+    },
+    {
+      "name": "the Administration",
+      "type": "keyword",
+      "occurrences": [
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 72,
+            "y": 517.1928,
+            "width": 468.13132800000017,
+            "height": 11.04
+          },
+          "text": "the Administration"
+        },
+        {
+          "page": 3,
+          "boundingBox": {
+            "x": 71.97792,
+            "y": 609.697,
+            "width": 468.13799200000045,
+            "height": 11.04
+          },
+          "text": "The Administration"
+        }
+      ],
+      "firstPage": 3
+    }
+  ]
+}

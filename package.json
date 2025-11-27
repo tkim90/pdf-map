@@ -1,0 +1,101 @@
+{
+  "name": "pdf-map",
+  "displayName": "pdf-map",
+  "description": "Document preview with metadata navigation",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCustomEditor:pdf-map.preview",
+    "onCustomEditor:pdf-map.pdfPreview",
+    "onView:pdf-map.navigation",
+    "onCommand:pdf-map.openPreview",
+    "onCommand:pdf-map.generateMetadata"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "pdf-map.openPreview",
+        "title": "PDF Map: Open Preview"
+      },
+      {
+        "command": "pdf-map.navigateTo",
+        "title": "PDF Map: Navigate To"
+      },
+      {
+        "command": "pdf-map.generateMetadata",
+        "title": "PDF Map: Generate Metadata"
+      }
+    ],
+    "customEditors": [
+      {
+        "viewType": "pdf-map.preview",
+        "displayName": "PDF Map Preview",
+        "selector": [
+          {
+            "filenamePattern": "*.txt"
+          },
+          {
+            "filenamePattern": "*.md"
+          }
+        ],
+        "priority": "option"
+      },
+      {
+        "viewType": "pdf-map.pdfPreview",
+        "displayName": "PDF Map Preview (PDF)",
+        "selector": [
+          {
+            "filenamePattern": "*.pdf"
+          }
+        ],
+        "priority": "option"
+      }
+    ],
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "pdf-map-sidebar",
+          "title": "PDF Map",
+          "icon": "$(book)"
+        }
+      ]
+    },
+    "views": {
+      "pdf-map-sidebar": [
+        {
+          "id": "pdf-map.navigation",
+          "name": "Navigation",
+          "type": "tree"
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "vscode:prepublish": "pnpm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "pnpm run compile && pnpm run lint",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "22.x",
+    "@types/vscode": "^1.106.0",
+    "@vscode/test-cli": "^0.0.12",
+    "@vscode/test-electron": "^2.5.2",
+    "eslint": "^9.39.1",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.46.3"
+  },
+  "dependencies": {
+    "compromise": "^14.14.4",
+    "pdfjs-dist": "3.11.174"
+  }
+}

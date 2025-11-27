@@ -1,0 +1,43 @@
+# Introduction
+
+Welcome to this sample document. This file demonstrates how the PDF-Map extension handles text documents with structured content including headings, subheadings, and various sections.
+
+## Background
+
+The PDF-Map extension was designed to help users navigate through large documents efficiently. By extracting metadata about the document structure, users can quickly jump to specific sections without manually scrolling through pages of content.
+
+### History
+
+Document navigation has always been a challenge in traditional text editors. Most editors provide basic search functionality, but lack the ability to understand document structure and provide intelligent navigation.
+
+## Key Concepts
+
+Understanding the core concepts behind this extension will help you make the most of its features.
+
+### Headings and Subheadings
+
+Headings serve as the primary organizational structure of any document. They create a hierarchy that helps readers understand the relationship between different sections.
+
+### Chunks
+
+Chunks represent logical groupings of content that may not correspond to traditional heading structures. They can be paragraphs, code blocks, or any other meaningful unit of content.
+
+### Coordinates
+
+For PDF documents, coordinates provide precise positioning information that allows the extension to scroll to exact locations within a page, not just to page boundaries.
+
+## Advanced Features
+
+This section covers more advanced capabilities of the extension.
+
+### Multi-format Support
+
+The extension supports multiple document formats including PDF, TXT, and MD files. Each format has its own metadata extraction process, but the navigation interface remains consistent.
+
+### Custom Metadata
+
+Users can define custom metadata files to override or supplement the automatically extracted structure. This is useful for documents where the automatic extraction may not capture the intended organization.
+
+## Conclusion
+
+This sample document has demonstrated the various structural elements that the PDF-Map extension can recognize and navigate. Feel free to use this document to test the extension's navigation features.

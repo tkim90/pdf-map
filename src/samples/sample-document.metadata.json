@@ -1,0 +1,91 @@
+{
+  "file": "sample-document.txt",
+  "totalPages": 1,
+  "items": [
+    {
+      "type": "heading",
+      "title": "Introduction",
+      "page": 1,
+      "line": 1,
+      "coordinates": { "x": 0, "y": 0 }
+    },
+    {
+      "type": "subheading",
+      "title": "Background",
+      "page": 1,
+      "line": 5,
+      "coordinates": { "x": 0, "y": 80 }
+    },
+    {
+      "type": "subheading",
+      "title": "History",
+      "page": 1,
+      "line": 9,
+      "level": 3,
+      "coordinates": { "x": 0, "y": 160 }
+    },
+    {
+      "type": "heading",
+      "title": "Key Concepts",
+      "page": 1,
+      "line": 13,
+      "coordinates": { "x": 0, "y": 240 }
+    },
+    {
+      "type": "subheading",
+      "title": "Headings and Subheadings",
+      "page": 1,
+      "line": 17,
+      "coordinates": { "x": 0, "y": 320 }
+    },
+    {
+      "type": "chunk",
+      "title": "Chunk: Heading explanation",
+      "page": 1,
+      "line": 19,
+      "coordinates": { "x": 0, "y": 360 }
+    },
+    {
+      "type": "subheading",
+      "title": "Chunks",
+      "page": 1,
+      "line": 21,
+      "coordinates": { "x": 0, "y": 400 }
+    },
+    {
+      "type": "subheading",
+      "title": "Coordinates",
+      "page": 1,
+      "line": 25,
+      "coordinates": { "x": 0, "y": 480 }
+    },
+    {
+      "type": "heading",
+      "title": "Advanced Features",
+      "page": 1,
+      "line": 29,
+      "coordinates": { "x": 0, "y": 560 }
+    },
+    {
+      "type": "subheading",
+      "title": "Multi-format Support",
+      "page": 1,
+      "line": 33,
+      "coordinates": { "x": 0, "y": 640 }
+    },
+    {
+      "type": "subheading",
+      "title": "Custom Metadata",
+      "page": 1,
+      "line": 37,
+      "coordinates": { "x": 0, "y": 720 }
+    },
+    {
+      "type": "heading",
+      "title": "Conclusion",
+      "page": 1,
+      "line": 41,
+      "coordinates": { "x": 0, "y": 800 }
+    }
+  ]
+}
